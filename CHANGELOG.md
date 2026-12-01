@@ -2,6 +2,17 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v0.11.2](https://github.com/aacebedo/boilerplate-templates/compare/497c484bf68a44192c17b95fecc1f5cd1916435c..v0.11.2) - 2026-11-30
+#### Miscellaneous Chores
+- (**deps**) Update the markdown dprint plugin in static/dprint/base.... - ([bb21095](https://github.com/aacebedo/boilerplate-templates/commit/bb210955e084fa5eb72322a6c0aaba4708416e5a)) - ci-actions-dep-updater[bot]
+- (**deps**) deps(github): bump Action release for jdx/mise-action fr... - ([2615f8a](https://github.com/aacebedo/boilerplate-templates/commit/2615f8a34f4dce981e351791a3c7054c9189630f)) - ci-actions-dep-updater[bot]
+- (**deps**) Update hugo in static/mise/config/hugo.toml - ([b8a1f9b](https://github.com/aacebedo/boilerplate-templates/commit/b8a1f9b6c60a923d860414220d9454ec8016607d)) - ci-actions-dep-updater[bot]
+- (**deps**) Update checkov in static/mise/config/helmcharts.toml - ([90f8dbb](https://github.com/aacebedo/boilerplate-templates/commit/90f8dbbd8f527bf3f8b4729949b21180cff0de5a)) - ci-actions-dep-updater[bot]
+- (**deps**) Update rumdl in static/mise/config/base.toml - ([56ad4bc](https://github.com/aacebedo/boilerplate-templates/commit/56ad4bcbfc4ac12e9c3b0bdf5cde8e63a619cb89)) - ci-actions-dep-updater[bot]
+- (**deps**) Apply the templates at the latest release - ([497c484](https://github.com/aacebedo/boilerplate-templates/commit/497c484bf68a44192c17b95fecc1f5cd1916435c)) - ci-actions-dep-updater[bot]
+
+- - -
+
 ## [v0.11.1](https://github.com/aacebedo/boilerplate-templates/compare/d4a51df44e4c27a0422acc5cbd58bf515705b5e5..v0.11.1) - 2026-11-28
 #### Miscellaneous Chores
 - (**deps**) Update rumdl in static/mise/config/base.toml - ([b4d27a0](https://github.com/aacebedo/boilerplate-templates/commit/b4d27a0107defa9065cb6dd868e7d77da2aef3c3)) - ci-actions-dep-updater[bot]
