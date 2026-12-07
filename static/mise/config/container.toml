@@ -1,5 +1,5 @@
 [tools]
-hadolint = "2.15.1"
+hadolint = "2.16.1"
 
 [env]
 IMAGE_NAME = "ghcr.io/{{vars.repo_owner}}/{{vars.repo_name}}"
