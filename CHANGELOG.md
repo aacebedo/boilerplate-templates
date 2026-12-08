@@ -2,6 +2,31 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v0.11.3](https://github.com/aacebedo/boilerplate-templates/compare/6f17d1cf2cef6f1fbbf2223f1d3e14e526b082c1..v0.11.3) - 2026-12-07
+#### Miscellaneous Chores
+- (**deps**) deps(github): bump Action release for jdx/mise-action fr... - ([430e98d](https://github.com/aacebedo/boilerplate-templates/commit/430e98d2e5197e513011e76f1ab098bb7504de8f)) - ci-actions-dep-updater[bot]
+- (**deps**) Update cargo-llvm-cov in static/mise/config/rust.toml - ([b9da623](https://github.com/aacebedo/boilerplate-templates/commit/b9da6232bad84d12d9ffcef54bcfd1731905a2a4)) - ci-actions-dep-updater[bot]
+- (**deps**) Update lighthouse in static/mise/tasks/hugo/hugo/test_fi... - ([76dd0f0](https://github.com/aacebedo/boilerplate-templates/commit/76dd0f0fd9f8463b17420f1db511dc25fb4518e2)) - ci-actions-dep-updater[bot]
+- (**deps**) Update djlint in static/mise/config/hugo.toml - ([063d17e](https://github.com/aacebedo/boilerplate-templates/commit/063d17ef5d1f9779f5057d3e04f32af24f56d6f9)) - ci-actions-dep-updater[bot]
+- (**deps**) Update hugo in static/mise/config/hugo.toml - ([f043def](https://github.com/aacebedo/boilerplate-templates/commit/f043defca46f57a24de6fb1fdcd96aeab7b29a2e)) - ci-actions-dep-updater[bot]
+- (**deps**) Update shellcheck in static/mise/config/base.toml - ([3d42f75](https://github.com/aacebedo/boilerplate-templates/commit/3d42f75276e17a93b79dc9bde1b1fce22444a3e2)) - ci-actions-dep-updater[bot]
+- (**deps**) Update the ruff dprint plugin in static/dprint/python.json - ([42b66ed](https://github.com/aacebedo/boilerplate-templates/commit/42b66ed33b1c6795515ab20f5600481b3f5a76bf)) - ci-actions-dep-updater[bot]
+- (**deps**) Update trivy in static/mise/config/base.toml - ([290934d](https://github.com/aacebedo/boilerplate-templates/commit/290934d0f528a9ee78bf558ec3f2af7e5f1a1e58)) - ci-actions-dep-updater[bot]
+- (**deps**) Update helm in static/mise/config/helmcharts.toml - ([cf21198](https://github.com/aacebedo/boilerplate-templates/commit/cf211982f044ae896d7a17c3354c9ec5aa3efa89)) - ci-actions-dep-updater[bot]
+- (**deps**) Update hadolint in static/mise/config/container.toml - ([b7f45fd](https://github.com/aacebedo/boilerplate-templates/commit/b7f45fdb6e3d0633bf468ba0647b7cf129d9fee7)) - ci-actions-dep-updater[bot]
+- (**deps**) Update the typescript dprint plugin in static/dprint/hug... - ([4b92729](https://github.com/aacebedo/boilerplate-templates/commit/4b927297b20381b010ee6dcac3b7c056d44eea1d)) - ci-actions-dep-updater[bot]
+- (**deps**) Update uv in static/mise/config/base.toml - ([f2977c9](https://github.com/aacebedo/boilerplate-templates/commit/f2977c9baeeb5c3004c5d66167df4668cc6e0fd7)) - ci-actions-dep-updater[bot]
+- (**deps**) Update updatecli in static/mise/config/base.toml - ([fc96eca](https://github.com/aacebedo/boilerplate-templates/commit/fc96eca20e81d4b3dae8d9dbb13771fdcd502031)) - ci-actions-dep-updater[bot]
+- (**deps**) Update the toml dprint plugin in static/dprint/base.json - ([191562d](https://github.com/aacebedo/boilerplate-templates/commit/191562d30297670ba957647a2ca8c4036a29811a)) - ci-actions-dep-updater[bot]
+- (**deps**) Update gh in static/mise/config/base.toml - ([4d44214](https://github.com/aacebedo/boilerplate-templates/commit/4d442141b2809d08ad3bbeaaff267819355e2d7d)) - ci-actions-dep-updater[bot]
+- (**deps**) Update dprint in static/mise/config/base.toml - ([d5ae0e7](https://github.com/aacebedo/boilerplate-templates/commit/d5ae0e72b812bb6ada76eca6579c121ad5da63c4)) - ci-actions-dep-updater[bot]
+- (**deps**) Update prek in static/mise/config/base.toml - ([e4dabde](https://github.com/aacebedo/boilerplate-templates/commit/e4dabde3f983cfbc1a1db977ec6f439544162814)) - ci-actions-dep-updater[bot]
+- (**deps**) Apply the templates at the latest release - ([41a1a74](https://github.com/aacebedo/boilerplate-templates/commit/41a1a74382efc2c5c536f5d13e0d864c2db22d12)) - ci-actions-dep-updater[bot]
+- (**deps**) Update the json dprint plugin in static/dprint/base.json - ([0559401](https://github.com/aacebedo/boilerplate-templates/commit/0559401a28a20c0e024dbff92b883f199181c4da)) - ci-actions-dep-updater[bot]
+- (**deps**) Update the dockerfile dprint plugin in static/dprint/con... - ([6f17d1c](https://github.com/aacebedo/boilerplate-templates/commit/6f17d1cf2cef6f1fbbf2223f1d3e14e526b082c1)) - ci-actions-dep-updater[bot]
+
+- - -
+
 ## [v0.11.2](https://github.com/aacebedo/boilerplate-templates/compare/497c484bf68a44192c17b95fecc1f5cd1916435c..v0.11.2) - 2026-11-30
 #### Miscellaneous Chores
 - (**deps**) Update the markdown dprint plugin in static/dprint/base.... - ([bb21095](https://github.com/aacebedo/boilerplate-templates/commit/bb210955e084fa5eb72322a6c0aaba4708416e5a)) - ci-actions-dep-updater[bot]
