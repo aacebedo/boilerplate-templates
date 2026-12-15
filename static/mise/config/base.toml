@@ -16,7 +16,7 @@ biome = "2.6.2"
 uv = "0.13.15"
 "pipx:reuse" = { version = "6.3.0", extras = "charset-normalizer" }
 boilerplate = "0.17.1"
-yq = "4.54.3"
+yq = "4.55.1"
 
 [vars]
 # editorconfig-checker-disable
