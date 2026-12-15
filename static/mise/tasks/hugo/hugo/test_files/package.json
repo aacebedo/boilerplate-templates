@@ -1,7 +1,7 @@
 {
   "private": true,
   "dependencies": {
-    "lighthouse": "13.7.0",
+    "lighthouse": "13.8.0",
     "puppeteer": "26.1.0"
   },
   "allowScripts": {
