@@ -15,7 +15,7 @@ runs:
   using: composite
   steps:
     - name: Setup mise
-      uses: jdx/mise-action@v5.6.1
+      uses: jdx/mise-action@v5.6.2
       with:
         bootstrap: true
         cache: false
