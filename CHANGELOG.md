@@ -2,6 +2,30 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v0.11.5](https://github.com/aacebedo/boilerplate-templates/compare/c01fb0dfc0739141fc983e9f77442b531880d588..v0.11.5) - 2026-12-21
+#### Miscellaneous Chores
+- (**deps**) Update lighthouse in static/mise/tasks/hugo/hugo/test_fi... - ([2dd19ea](https://github.com/aacebedo/boilerplate-templates/commit/2dd19eacb045ca84580cf249822cc809177b3cc7)) - ci-actions-dep-updater[bot]
+- (**deps**) Update node in static/mise/config/hugo.toml - ([b7fa568](https://github.com/aacebedo/boilerplate-templates/commit/b7fa568db4bd54bcba91e18939473a7d0ea65c2e)) - ci-actions-dep-updater[bot]
+- (**deps**) Update rumdl in static/mise/config/base.toml - ([0228ccb](https://github.com/aacebedo/boilerplate-templates/commit/0228ccb1071ab452ad4f96ecf3e18d21b46dd1aa)) - ci-actions-dep-updater[bot]
+- (**deps**) Update ruff in static/mise/config/python.toml - ([04f3f58](https://github.com/aacebedo/boilerplate-templates/commit/04f3f58cb926923fea00b3be8e6b43d930bd3bcd)) - ci-actions-dep-updater[bot]
+- (**deps**) deps(github): bump Action release for jdx/mise-action fr... - ([2733b27](https://github.com/aacebedo/boilerplate-templates/commit/2733b27ecd2f4b42d8458d79d40f4e11d4b20e33)) - ci-actions-dep-updater[bot]
+- (**deps**) Update alejandra in static/mise/config/nix.toml - ([ccfe089](https://github.com/aacebedo/boilerplate-templates/commit/ccfe0897b0750be265f07220180d5859339d0715)) - ci-actions-dep-updater[bot]
+- (**deps**) Update djlint in static/mise/config/hugo.toml - ([a2d4788](https://github.com/aacebedo/boilerplate-templates/commit/a2d4788f101fa4e06f6503a1b25a8df2cce0c777)) - ci-actions-dep-updater[bot]
+- (**deps**) Update puppeteer in static/mise/tasks/hugo/hugo/test_fil... - ([e23aeb4](https://github.com/aacebedo/boilerplate-templates/commit/e23aeb4a732148d9e8ba0038e3c734ee3aaafa33)) - ci-actions-dep-updater[bot]
+- (**deps**) Update hadolint in static/mise/config/container.toml - ([9b22f31](https://github.com/aacebedo/boilerplate-templates/commit/9b22f31e75f3ef9237026b5f991116a3d2a251f8)) - ci-actions-dep-updater[bot]
+- (**deps**) Update updatecli in static/mise/config/base.toml - ([1abd403](https://github.com/aacebedo/boilerplate-templates/commit/1abd4031c4182a4ea5a9356ee9e990165a370ef7)) - ci-actions-dep-updater[bot]
+- (**deps**) Update hugo in static/mise/config/hugo.toml - ([8cc1062](https://github.com/aacebedo/boilerplate-templates/commit/8cc1062df83b4c12fb7acd63a84921590a031b42)) - ci-actions-dep-updater[bot]
+- (**deps**) Update uv in static/mise/config/base.toml - ([cf18c66](https://github.com/aacebedo/boilerplate-templates/commit/cf18c66b3dfa59ae850062b01df8cccbf83f3fc1)) - ci-actions-dep-updater[bot]
+- (**deps**) Update gh in static/mise/config/base.toml - ([ad697b9](https://github.com/aacebedo/boilerplate-templates/commit/ad697b9def7f383161b0cbc2af89bb47043a3fff)) - ci-actions-dep-updater[bot]
+- (**deps**) Update tombi in static/mise/config/base.toml - ([6183e09](https://github.com/aacebedo/boilerplate-templates/commit/6183e0989ad80af6e0034182faed76c6f80cef2a)) - ci-actions-dep-updater[bot]
+- (**deps**) Update prek in static/mise/config/base.toml - ([26bb2ee](https://github.com/aacebedo/boilerplate-templates/commit/26bb2ee9fcb3d08baa151a81bd9dce8db250aad4)) - ci-actions-dep-updater[bot]
+- (**deps**) Update editorconfig-checker in static/mise/config/base.toml - ([7636ac2](https://github.com/aacebedo/boilerplate-templates/commit/7636ac2195d138fb38c22e1eb61478a0ecf26639)) - ci-actions-dep-updater[bot]
+- (**deps**) Update actions/create-github-app-token in .github/workfl... - ([341958a](https://github.com/aacebedo/boilerplate-templates/commit/341958a96adfb21d4cadf6dd13dc1f31548bf31a)) - ci-actions-dep-updater[bot]
+- (**deps**) Update the ruff dprint plugin in static/dprint/python.json - ([30c08fb](https://github.com/aacebedo/boilerplate-templates/commit/30c08fb4b4dcb3deaefe884c7e7434ca0f69c45c)) - ci-actions-dep-updater[bot]
+- (**deps**) Apply the templates at the latest release - ([c01fb0d](https://github.com/aacebedo/boilerplate-templates/commit/c01fb0dfc0739141fc983e9f77442b531880d588)) - ci-actions-dep-updater[bot]
+
+- - -
+
 ## [v0.11.4](https://github.com/aacebedo/boilerplate-templates/compare/71cf0b870376c61785ea57e90ff2379f79a85bc1..v0.11.4) - 2026-12-15
 #### Miscellaneous Chores
 - (**deps**) Update lighthouse in static/mise/tasks/hugo/hugo/test_fi... - ([78569d8](https://github.com/aacebedo/boilerplate-templates/commit/78569d80268b1df4094682d7390382387ae45b0e)) - ci-actions-dep-updater[bot]
